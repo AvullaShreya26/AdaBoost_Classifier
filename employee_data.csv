@@ -1,0 +1,17 @@
+Age,Experience,Working_Hours,Education,Salary
+22,1,6,1,Low
+24,2,7,1,Low
+26,3,8,2,Low
+28,4,8,2,Low
+30,5,9,3,High
+32,6,9,3,High
+34,7,10,3,High
+36,8,10,4,High
+25,2,7,1,Low
+27,3,8,2,Low
+29,4,8,2,High
+31,5,9,3,High
+33,6,9,3,High
+35,7,10,4,High
+37,8,10,4,High
+40,10,11,4,High
